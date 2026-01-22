@@ -1,0 +1,11 @@
+{
+    "tegangan": 220.5,
+    "arus": 1.23,
+    "daya_watt": 270.6,
+    "energi_kwh": 1.234,
+    "frekuensi": 50,
+    "pf": 0.98,
+    "device_id": "001",
+    "relay": "on",
+    "timestamp": "2026-01-22 12:13:05"
+}
